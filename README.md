@@ -39,7 +39,7 @@ Contributed as a team member to the research publication:
 **Integrated Machine Learning Models for Cotton Crop: Soil Density Analysis, Health Monitoring and Region Based Price Prediction**
 
 Published in the International Journal of Innovative Research in Advanced Engineering (IJIRAE).
-
+https://doi.org/10.26562/ijirae.2025.v1210.04
 ---
 
 ## Technical Skills
