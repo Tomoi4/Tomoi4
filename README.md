@@ -40,8 +40,6 @@ Contributed as a team member to the research publication:
 
 Published in the International Journal of Innovative Research in Advanced Engineering (IJIRAE).
 
-DOI: https://doi.org/10.26562/ijirae.v12i09.04
-
 ---
 
 ## Technical Skills
