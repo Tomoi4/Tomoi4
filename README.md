@@ -30,7 +30,7 @@ Developed a nutrition-focused application using Indian food-composition data, fe
 
 **Tools:** Python, Pandas, MySQL, Streamlit
 
-### 4. [Pizza Ordering, Billing & Sales Analytics](https://github.com/Tomoi4/Pizza-Ordering-Billing-Sales-Analytics)
+### 4. [Pizza Ordering & Sales Analytics](https://github.com/Tomoi4/Pizza-Ordering-Billing-Sales-Analytics)
 Built an ordering and billing application with sales analytics to explore order trends, product performance and customer activity using a synthetic dataset.
 
 **Tools:** Python, Flask, SQLite, SQL, Streamlit, Pandas, Plotly
