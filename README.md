@@ -1,97 +1,57 @@
 # Hi, I'm Monisha 👋
 
-I am a Computer Science Engineering graduate specialising in Data Science, with an interest in data analytics, business intelligence, statistical analysis and data-driven problem-solving.
+Computer Science Engineering graduate specialising in Data Science, interested in data analytics, business intelligence, data visualisation and practical problem-solving.
 
-I enjoy working with datasets to understand business problems, identify patterns, evaluate performance and communicate findings through analytical reports and interactive dashboards.
-
-My portfolio explores financial, retail, sales and healthcare-focused analytics.
+I enjoy working with structured datasets, exploring patterns, evaluating performance and developing applications and dashboards that communicate useful insights.
 
 ## Areas of Interest
 
 - Data Analytics and Exploratory Data Analysis
-- Business Intelligence and Reporting
-- Financial and Payment Reliability Analytics
-- Customer and Sales Analytics
+- Business Intelligence and Data Visualisation
+- Statistical Analysis and Data Quality
+- Financial and Transaction Analytics
+- Customer Behaviour and Retail Analytics
 - Healthcare and Nutrition Analytics
-- Data Quality and Statistical Analysis
 
 ## Featured Projects
 
-### 1. [Indian UPI Payment Failure & Transaction Reliability Analysis](https://github.com/Tomoi4/UPI-Payment-Failure-and-Reliability-Analysis)
-
-**Financial Analytics | April 2024 – March 2026**
-
-An analysis of monthly bank-level UPI performance data published by NPCI, covering 24 reporting periods.
-
-- Examined payment approval rates, business declines and technical declines across remitter and beneficiary bank roles.
-- Evaluated bank-level technical performance, debit reversal outcomes and reporting coverage.
-- Developed a five-page Power BI dashboard covering ecosystem performance, transaction reliability, bank benchmarking, reversals and data quality.
+### 1. [UPI Payment Failure & Transaction Reliability Analysis](https://github.com/Tomoi4/UPI-Payment-Failure-and-Reliability-Analysis)
+Analysed publicly available bank-level UPI data using Python and SQL, with a five-page Power BI dashboard covering transaction reliability, bank performance, debit reversals and data quality.
 
 **Tools:** Python, SQL, Power BI
 
 ### 2. [Customer Shopping Behaviour Analysis](https://github.com/Tomoi4/Customer-Shopping-Behaviour-Analysis)
+Explored 3,900 retail purchase records to examine customer behaviour, spending patterns, product preferences and sales performance using Python, MySQL, Power BI and Streamlit.
 
-**Retail and Customer Analytics**
+**Tools:** Python, Pandas, MySQL, Power BI, Streamlit
 
-An end-to-end retail analytics project exploring customer purchases, product performance and promotional patterns using 3,900 purchase records.
+### 3. [NutriPath – Personalised Indian Nutrition Assistant](https://github.com/Tomoi4/NutriPath-Personalised-Indian-Nutrition-Assistant)
+Developed a nutrition-focused application using Indian food-composition data, featuring nutritional assessments, BMI classification, BMR and TDEE calculations, recipe exploration and rule-based recommendations.
 
-- Analysed customer purchasing behaviour, product category performance, geographical sales and subscription patterns.
-- Performed data preparation and SQL-based analysis to evaluate customer and business performance.
-- Extended a tutorial-based analytics workflow by integrating an interactive Streamlit application for further data exploration and reporting.
+**Tools:** Python, Pandas, MySQL, Streamlit
 
-**Tools:** Python, MySQL, Power BI, Streamlit
+### 4. [Pizza Ordering, Billing & Sales Analytics](https://github.com/Tomoi4/Pizza-Ordering-Billing-Sales-Analytics)
+Built an ordering and billing application with sales analytics to explore order trends, product performance and customer activity using a synthetic dataset.
 
-### 3. [Pizza Ordering, Billing & Sales Analytics](https://github.com/Tomoi4/Pizza-Ordering-Billing-Sales-Analytics)
-
-**Sales and Business Analytics**
-
-An ordering and billing application extended into a sales analytics project using a synthetic dataset representing a fictional pizza business.
-
-- Developed an ordering and billing workflow with customer orders, checkout, invoice generation and order history.
-- Analysed 1,000 synthetic orders and 2,502 order-line records to evaluate revenue, product demand and customer ordering patterns.
-- Built interactive Streamlit dashboards and identified product, order-size and monthly sales patterns.
-
-**Tools:** Python, SQL, SQLite, Flask, Streamlit
-
-*Dataset and business results are simulated for educational and portfolio purposes.*
-
-### 4. [NutriPath – Personalised Indian Nutrition Assistant](https://github.com/Tomoi4/NutriPath-Personalized-Nutrition-Assistant)
-
-**Healthcare and Nutrition Analytics**
-
-An interactive nutrition analytics application using Indian food-composition and recipe data.
-
-- Standardised and analysed nutrition datasets to support nutritional assessment and recipe exploration.
-- Implemented BMI classification, calorie requirement estimation and explainable, rule-based recipe recommendations.
-- Developed statistical reporting, data-quality monitoring and interactive visualisations using structured MySQL data.
-
-**Tools:** Python, MySQL, Streamlit, Pandas, NumPy
-
-*Developed as an educational nutrition analytics application, not a medical diagnosis or treatment system.*
-
-## Research Publication
-
-### [Integrated Machine Learning Models for Cotton Crop: Soil Density Analysis, Health Monitoring and Region-Based Price Prediction](https://doi.org/10.26562/ijirae.2025.v1210.04)
-
-Co-authored research paper published in the *International Journal of Innovative Research in Advanced Engineering (IJIRAE)*, Volume 12, Issue 10, November 2025.
-
-The research explores machine learning applications in agricultural analysis, crop health monitoring and region-based price prediction.
+**Tools:** Python, Flask, SQLite, SQL, Streamlit, Pandas, Plotly
 
 ## Technical Toolkit
 
-| Category | Technologies and Concepts |
-|---|---|
-| Programming | Python, SQL |
-| Databases | MySQL, SQLite |
-| Python Libraries | Pandas, NumPy, Matplotlib, Seaborn, Plotly |
-| Business Intelligence | Power BI, Excel, Tableau |
-| Applications | Streamlit |
-| Tools | Git, GitHub, Jupyter Notebook, VS Code |
-| Analytics | Data Cleaning, EDA, Statistical Analysis, KPI Reporting, Data Quality, Dashboard Development |
+- **Programming:** Python, SQL
+- **Databases:** MySQL, SQLite
+- **Python Libraries:** Pandas, NumPy, Matplotlib, Seaborn, Plotly
+- **BI & Visualisation:** Power BI, Tableau, Microsoft Excel, Streamlit
+- **Tools:** Git, GitHub, Jupyter Notebook, VS Code
+
+## Research Publication
+
+**Integrated Machine Learning Models for Cotton Crop: Soil Density Analysis, Health Monitoring and Region Based Price Prediction**
+
+Published in IJIRAE, Volume 12, Issue 10, November 2025.
+
+[View publication – DOI: 10.26562/ijirae.2025.v1210.04](https://doi.org/10.26562/ijirae.2025.v1210.04)
 
 ## Connect
 
-- **LinkedIn:** [Monisha N](https://www.linkedin.com/in/monisha-n-76018829b/)
-- **GitHub:** [Tomoi4](https://github.com/Tomoi4)
-
-Thanks for visiting my portfolio!
+- [LinkedIn](YOUR_LINKEDIN_PROFILE_URL)
+- [GitHub](https://github.com/Tomoi4)
